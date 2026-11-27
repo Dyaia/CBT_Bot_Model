@@ -1,0 +1,7 @@
+# Exclude quantized model weights (>100MB GitHub limit)
+*.gguf
+*.safetensors
+*.bin
+*.pth
+*.pt
+__pycache__/
